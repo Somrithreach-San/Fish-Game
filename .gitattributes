@@ -6,3 +6,4 @@ Assets/Graphics/GUI[[:space:]]Components/*.png filter=lfs diff=lfs merge=lfs -te
 *.unityweb -text
 *.wasm -text
 *.data -text
+docs/Build/docs.data.unityweb filter=lfs diff=lfs merge=lfs -text
